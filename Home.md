@@ -6,9 +6,9 @@
 
 **Five-Language Wiki Site (including Search/Explorer/Language Switch): <https://zokindesign.github.io/neo-idt/en/>**
 
-**五語 Wiki サイト（検索／Explorer／言語切り替え機能付き）：<https://zokindesign.github.io/neo-idt/jp/>**
+**五語 Wiki サイト（検索／Explorer／言語切り替え機能付き）：<https://zokindesign.github.io/neo-idt/jp/index>**
 
-**5개 언어 위키 사이트 (검색/탐색기/언어 전환 기능 포함): <https://zokindesign.github.io/neo-idt/ko/>**
+**5개 언어 위키 사이트 (검색/탐색기/언어 전환 기능 포함): <https://zokindesign.github.io/neo-idt/ko/index>**
 
 ## 板块
 
